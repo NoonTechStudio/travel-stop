@@ -1,8 +1,8 @@
 // Content for the Singapore–Malaysia package, cleaned up from the current site.
 // In production this would come from the CMS / WooCommerce product.
 
-export const WHATSAPP_NUMBER = "910000000000"; // TODO: replace with Travel Stop's WhatsApp number
-export const PHONE_NUMBER = "+91 00000 00000"; // TODO: replace with Travel Stop's phone number
+export const WHATSAPP_NUMBER = "918000403090"; // MeridianGrid for now. TODO: replace with Travel Stop's WhatsApp number
+export const PHONE_NUMBER = "+91 80004 03090"; // MeridianGrid for now. TODO: replace with Travel Stop's phone number
 
 export const pkg = {
   title: "Singapore & Malaysia",
